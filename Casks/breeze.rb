@@ -1,6 +1,6 @@
 cask "breeze" do
-  version "3.1.1"
-  sha256 "652758a2be6ffedd5d8e29563f1384e4c4cd6c1c6500a0d6905ea3d7684fa513"
+  version "3.1.2"
+  sha256 "f4eef940cbacabcc597410f0f6bd79a57de5161d3661a49e501ef1be77898d9e"
 
   url "https://github.com/deretame/Breeze/releases/download/v#{version}/Breeze-macOS-#{version}.dmg"
   name "Breeze"
