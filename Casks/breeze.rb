@@ -2,7 +2,7 @@ cask "breeze" do
   version "3.1.2"
   sha256 "f4eef940cbacabcc597410f0f6bd79a57de5161d3661a49e501ef1be77898d9e"
 
-  url "https://github.com/deretame/Breeze/releases/download/v#{version}/Breeze-macOS-#{version}.dmg"
+  url "https://github.com/deretame/Breeze/releases/download/v#{version}/Breeze-macOS-v#{version}.dmg"
   name "Breeze"
   desc "哔咔(PicACG)与禁漫(jm)的第三方桌面客户端"
   homepage "https://github.com/deretame/Breeze"
